@@ -7,3 +7,7 @@
 *.fastq
 *.aa
 *.pdf
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
